@@ -1,0 +1,8 @@
+{
+  "name": "СТО V8 servise",
+  "description": "Профільний техцентр V8 Service у Києві (вул. Волинська, 65): Range Rover, Land Rover, BMW, Mercedes-Benz, VAG. Дилерська діагностика JLR SDD/Pathfinder, пневмопідвіска, автоелектрика, двигуни V6/V8 та ТО.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
